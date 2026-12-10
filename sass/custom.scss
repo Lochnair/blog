@@ -1,0 +1,11 @@
+// Duckquill renders a "tags:" link (to the tag index) as a bare <a> inside
+// ul.tags, so the pill styling for tag links hits it too. Make it a plain label.
+.tags > a.tag {
+	box-shadow: none;
+	background-color: transparent;
+	padding-inline: 0 0.25rem;
+
+	&:hover {
+		background-color: transparent;
+	}
+}
