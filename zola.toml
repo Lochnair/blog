@@ -89,5 +89,5 @@ show_source = true
 # Self-hosted GoatCounter; the theme builds https://{user}.{host}/count
 # and adds it to the CSP. count.js is served from this site.
 [extra.goatcounter]
-user = "stats"
-host = "lochnair.net"
+user = "blog"
+host = "stats.lochnair.net"
