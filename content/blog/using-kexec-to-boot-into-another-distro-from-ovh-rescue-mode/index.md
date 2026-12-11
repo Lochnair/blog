@@ -4,7 +4,7 @@ date = 2022-08-08T17:08:49+02:00
 aliases = ["/2022/08/08/using-kexec-to-boot-into-another-distro-from-ovh-rescue-mode/"]
 
 [taxonomies]
-tags = ["kexec", "ovh-rescue-mode", "kernel-boot", "server-provisioning", "live-cd", "rescue-environment", "arch-linux"]
+tags = ["servers", "linux-kernel"]
 +++
 
 ## Motivation

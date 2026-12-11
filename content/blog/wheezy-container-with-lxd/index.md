@@ -4,7 +4,7 @@ date = 2017-01-05T12:46:53+01:00
 aliases = ["/2017/01/05/wheezy-container-with-lxd/"]
 
 [taxonomies]
-tags = ["lxd", "debian-wheezy", "container", "chroot-environment", "dns-setup", "linuxcontainers"]
+tags = ["containers", "debian"]
 +++
 
 As most of those who've read my blog posts before, I'm providing sch_cake binaries for the EdgeRouter series. Currently whenever there's an update to the source I manually compile it for all the models.

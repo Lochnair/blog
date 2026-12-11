@@ -4,7 +4,7 @@ date = 2016-10-05T19:26:00+02:00
 aliases = ["/2016/10/05/build-environment-for-mips/"]
 
 [taxonomies]
-tags = ["mipsel", "qemu", "debootstrap", "cross-debootstrap", "emdebian", "chroot", "wheezy-mips", "build-environment"]
+tags = ["embedded", "cross-compiling", "mips", "debian"]
 +++
 
 When compiling userspace tools for the EdgeRouter models (I'm using the same method when compiling the kernel for the ER-X), I've been using the QEMU emulator to emulate the MIPS architecture, as opposed to typical cross-compiling. But it's a pain to set up, and in my case it's been horribly slow to run.

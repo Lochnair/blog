@@ -4,7 +4,7 @@ date = 2016-09-18T13:53:00+02:00
 aliases = ["/2016/09/18/cake-support-on-edgerouter-lite/"]
 
 [taxonomies]
-tags = ["cake-qos", "sch-cake", "bufferbloat", "edgerouter-lite", "mips-cross-compile", "traffic-shaping", "iproute2", "cavium-sdk"]
+tags = ["networking", "qos", "edgerouter", "cross-compiling"]
 +++
 
 **Update (9/Oct/2016):** The NAT feature in Cake now supports older kernels.

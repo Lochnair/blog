@@ -4,7 +4,7 @@ date = 2017-05-19T19:11:00+02:00
 aliases = ["/2017/05/19/building-an-octeon-toolchain/"]
 
 [taxonomies]
-tags = ["octeon", "cavium", "mips64", "cross-toolchain", "binutils", "gcc", "musl", "embedded-development"]
+tags = ["embedded", "cross-compiling", "mips"]
 +++
 
 ## Prerequisites

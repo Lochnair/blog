@@ -4,7 +4,7 @@ date = 2016-09-16T00:06:19+02:00
 aliases = ["/2016/09/15/install-pushbullet-indicator-ubuntu-1604/"]
 
 [taxonomies]
-tags = ["pushbullet", "ubuntu-16.04", "app-indicator", "elementaryos", "ppa-install", "linux-notifications", "desktop-integration"]
+tags = ["linux-desktop"]
 +++
 
 Recently after install the latest ElementaryOS, I found myself wanting to have a Pushbullet indicator in the wingpanel.

@@ -7,7 +7,7 @@ aliases = ["/2025/10/11/securing-my-incus-networks/"]
 scripts = ["mermaid-init.js"]
 
 [taxonomies]
-tags = ["incus", "container-networking", "network-isolation", "port-isolation", "opnsense", "debian", "homelab-security", "dhcp-32"]
+tags = ["homelab", "containers", "networking", "firewall"]
 +++
 
 If you're like me, you enjoy self hosting your own services for fun and the joy of learning. As long as you don't expose your services to the wild west that is the open internet, you're probably fine without thinking too much about security.

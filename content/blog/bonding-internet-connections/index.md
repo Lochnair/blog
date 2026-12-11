@@ -4,7 +4,7 @@ date = 2017-03-13T15:49:04+01:00
 aliases = ["/2017/03/13/bonding-internet-connections/"]
 
 [taxonomies]
-tags = ["network-bonding", "openvpn-bonding", "dsl-aggregation", "edgerouter", "debian", "load-balancing", "redundancy", "bonding-module"]
+tags = ["networking", "edgerouter", "debian"]
 +++
 
 ## Background ##

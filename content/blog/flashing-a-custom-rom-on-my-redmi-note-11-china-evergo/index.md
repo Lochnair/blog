@@ -4,7 +4,7 @@ date = 2025-01-15T13:21:24+01:00
 aliases = ["/2025/01/15/Flashing-a-custom-ROM-on-my-Redmi-Note-11-China-evergo/"]
 
 [taxonomies]
-tags = ["redmi-note-11", "custom-rom", "android-flashing", "mtkclient", "fastboot", "lineageos-gsi", "partition-backup", "project-treble", "hyperos", "miui"]
+tags = ["android"]
 +++
 
 ## Background

@@ -4,7 +4,7 @@ date = 2016-11-30T00:29:00+01:00
 aliases = ["/2016/11/29/netfilter-blocking-sites-using-tls/"]
 
 [taxonomies]
-tags = ["netfilter", "iptables", "tls-filtering", "sni-blocking", "xt-tls", "kernel-module", "network-firewall"]
+tags = ["networking", "firewall", "linux-kernel"]
 +++
 
 Blocking certain websites is a task most of us need to do from time to time. A challenge that has arisen in the last years is TLS. Blocking HTTP traffic is not the most straightforward task, but it can be done using the netfilter string module.
