@@ -1,0 +1,70 @@
+name: Publish
+
+on:
+  push:
+    branches: [master]
+  # Pull requests only build, so a broken page shows up before it is merged
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          submodules: true
+          persist-credentials: false
+
+      - uses: taiki-e/install-action@b1bff72f9b577aab3eca17ec2d85fb5926c2c457 # v2.90.19
+        with:
+          tool: zola@0.23.6
+
+      - name: Check internal links
+        run: zola check --skip-external-links
+
+      - name: Build
+        run: zola build
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: public/
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: production
+      url: https://lochnair.net
+    # A deploy removes the old files before uploading, so never let two overlap
+    concurrency:
+      group: publish-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: public
+
+      # Uses Bunny's storage HTTP API: empties the zone, uploads public/,
+      # then purges the pull zone. The SSD tier's primary region is
+      # Falkenstein, so the default storage.bunnycdn.com endpoint applies.
+      - uses: ayeressian/bunnycdn-storage-deploy@251c77f4b9e7e683ad00086de2bef5770c3386b2 # v2.4.5
+        with:
+          source: public
+          storageZoneName: ${{ vars.BUNNY_STORAGE_ZONE }}
+          storagePassword: ${{ secrets.BUNNY_STORAGE_PASSWORD }}
+          accessKey: ${{ secrets.BUNNY_API_KEY }}
+          pullZoneId: ${{ vars.BUNNY_PULL_ZONE_ID }}
+          remove: "true"
+          upload: "true"
+          purgePullZone: "true"
+          # Give the replicas time to catch up before the CDN refetches
+          purgePullZoneDelay: "10"
