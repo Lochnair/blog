@@ -83,6 +83,7 @@ socials = [
 	{ url = "mailto:contact@lochnair.net", name = "Email", icon = "%3Csvg role='img' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Ctitle%3EEmail%3C/title%3E%3Cpath d='M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.51l10 6.25 10-6.25V6H2zm20 2.87-9.47 5.92a1 1 0 0 1-1.06 0L2 8.87V18h20V8.87z'/%3E%3C/svg%3E" }
 ]
 show_copyright = true
+copyright = "Copyright © 2016-2026 Nils Andreas Svee"
 show_powered_by = true
 show_source = true
 
